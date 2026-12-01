@@ -31,14 +31,15 @@
       "ground_locked": true
     },
     "attack": {
-      "clip": "HV_180_Attack",
+      "clip": "Attack",
       "loop": false,
+      "source_start": 0.375,
+      "source_end": 0.75,
       "attack_sound_time": 0.078,
-      "hit_time": 0.21,
+      "hit_time": 0.208,
       "windup_time": 0.078,
       "recovery_end": 0.375,
-      "playback_speed": 1,
-      "contact_phase": 0.5833
+      "playback_speed": 1
     },
     "hit": {
       "clip": "HV_180_Hit",

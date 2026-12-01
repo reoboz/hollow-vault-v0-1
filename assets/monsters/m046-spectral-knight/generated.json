@@ -31,14 +31,13 @@
       "ground_locked": true
     },
     "attack": {
-      "clip": "HV_46_Attack",
+      "clip": "Quality_Attack",
       "loop": false,
       "attack_sound_time": 0.08,
       "hit_time": 0.21,
       "windup_time": 0.08,
       "recovery_end": 0.36,
-      "playback_speed": 1,
-      "contact_phase": 0.5833
+      "playback_speed": 1
     },
     "hit": {
       "clip": "HV_46_Hit",
