@@ -1,0 +1,100 @@
+{
+  "monster_id": "m130-voidbow-demon",
+  "game_monster_id": 130,
+  "status": {
+    "model": "ready",
+    "blender": "ready",
+    "rigging": "ready",
+    "animations": "ready",
+    "sounds": "ready",
+    "game_registration": "configured"
+  },
+  "model": {
+    "path": "/assets/monsters/m130-voidbow-demon/model/game/m130-voidbow-demon-motion-v2.glb?motion=163cce8d29bb&tex=e19609e684f4",
+    "rig_archetype": "humanoid",
+    "scale": 1,
+    "foot_origin": false,
+    "up_axis": "Y",
+    "forward_axis": "+Z"
+  },
+  "animations": {
+    "idle": {
+      "clip": "Idle",
+      "loop": true
+    },
+    "walk": {
+      "clip": "Move",
+      "loop": true,
+      "playback_speed": 1
+    },
+    "attack": {
+      "clip": "Attack",
+      "loop": false,
+      "source_start": 0.0,
+      "source_end": 1.042,
+      "attack_sound_time": 0.125,
+      "hit_time": 0.795,
+      "contact_phase": 0.6,
+      "windup_time": 0.0,
+      "recovery_end": 1.042,
+      "playback_speed": 1,
+      "presentation_duration_ms": 1042
+    },
+    "hit": {
+      "clip": "Hit",
+      "loop": false
+    },
+    "death": {
+      "clip": "Dead",
+      "loop": false,
+      "presentation_duration_ms": 1200,
+      "playback_speed": 1.111
+    },
+    "attack_far": {
+      "clip": "Attack",
+      "loop": false,
+      "source_start": 0.0,
+      "source_end": 1.042,
+      "attack_sound_time": 0.125,
+      "hit_time": 0.795,
+      "contact_phase": 0.6,
+      "windup_time": 0.0,
+      "recovery_end": 1.042,
+      "playback_speed": 1,
+      "presentation_duration_ms": 1042
+    },
+    "spawn": {
+      "clip": "Spawn",
+      "loop": false,
+      "presentation_duration_ms": 958
+    }
+  },
+  "sounds": {
+    "attack_voice": [
+      "audio/attack.wav"
+    ],
+    "hit": [],
+    "death": [
+      "audio/death.wav"
+    ]
+  },
+  "motion_library": {
+    "family": "humanoid",
+    "variant": "voidbow_demon",
+    "reused": [],
+    "version": 2,
+    "fps": 24,
+    "authored": true,
+    "original_model_path": "Meshy_AI_Voidshot_Huntress_20261130_texture.blend",
+    "original_walk_clip": "Move",
+    "blend_path": "art/monsters/monster_build.py",
+    "authored_clips": [
+      "Idle",
+      "Move",
+      "Attack",
+      "Hit",
+      "Dead",
+      "Spawn"
+    ]
+  }
+}
