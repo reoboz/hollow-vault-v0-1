@@ -15,38 +15,78 @@
     "scale": 1,
     "foot_origin": false,
     "up_axis": "Y",
-    "forward_axis": "+Z"
+    "forward_axis": "+Z",
+    "animation_path": "/assets/monsters/m192-ironclad-drillbeast/model/game/m192-ironclad-drillbeast-hv-motion-v3.glb?motion=2e1e9515ddf5",
+    "sizing_clip": "Idle"
   },
   "animations": {
     "idle": {
-      "clip": "Idle",
+      "clip": "HV_192_Idle",
       "loop": true
     },
     "walk": {
-      "clip": "Move",
+      "clip": "HV_192_Walk",
       "loop": true,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "ground_locked": true
     },
     "attack": {
-      "clip": "Attack",
+      "clip": "HV_192_Attack",
       "loop": false,
-      "source_start": 0.333,
-      "source_end": 0.708,
       "attack_sound_time": 0.078,
-      "hit_time": 0.208,
+      "hit_time": 0.21,
       "windup_time": 0.078,
       "recovery_end": 0.375,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5833
     },
     "hit": {
-      "clip": "Hit",
+      "clip": "HV_192_Hit",
       "loop": false
     },
     "death": {
-      "clip": "Dead",
+      "clip": "HV_192_Death",
       "loop": false,
       "presentation_duration_ms": 1200,
       "playback_speed": 1.111
+    },
+    "special": {
+      "charge_windup": {
+        "loop": false,
+        "clip": "HV_192_Special_Charge_Windup",
+        "trigger": {
+          "charge": "start"
+        },
+        "mode": "attack",
+        "lunge": false,
+        "attack_sound_time": 0.08,
+        "hit_time": 0.21,
+        "contact_phase": 0.5833,
+        "windup_time": 0.08,
+        "recovery_end": 0.36
+      },
+      "charge_hold": {
+        "loop": true,
+        "clip": "HV_192_Special_Charge_Hold",
+        "trigger": {
+          "hold": "charge"
+        }
+      },
+      "charge_execute": {
+        "loop": false,
+        "clip": "HV_192_Special_Charge_Execute",
+        "trigger": {
+          "charge": "release",
+          "moved": true
+        },
+        "mode": "action",
+        "create": true,
+        "attack_sound_time": 0.08,
+        "hit_time": 0.21,
+        "contact_phase": 0.5833,
+        "windup_time": 0.08,
+        "recovery_end": 0.36
+      }
     }
   },
   "sounds": {
@@ -76,5 +116,25 @@
       "Dead",
       "Spawn"
     ]
+  },
+  "species_motion": {
+    "version": 3,
+    "fps": 30,
+    "script": "scripts/blender/build_species_motion.py",
+    "recipe": "species_roster_b.py#DrillBeast",
+    "source": "public/assets/monsters/m192-ironclad-drillbeast/model/game/m192-ironclad-drillbeast-motion-v2.glb",
+    "blend_path": "public/assets/monsters/m192-ironclad-drillbeast/model/blender/m192-ironclad-drillbeast-hv-motion-v3.blend",
+    "animation_glb": "public/assets/monsters/m192-ironclad-drillbeast/model/game/m192-ironclad-drillbeast-hv-motion-v3.glb",
+    "clips": [
+      "HV_192_Idle",
+      "HV_192_Walk",
+      "HV_192_Attack",
+      "HV_192_Hit",
+      "HV_192_Death",
+      "HV_192_Special_Charge_Windup",
+      "HV_192_Special_Charge_Hold",
+      "HV_192_Special_Charge_Execute"
+    ],
+    "tile_model_units": 1.1283
   }
 }

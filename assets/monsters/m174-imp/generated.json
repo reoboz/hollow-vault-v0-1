@@ -15,60 +15,70 @@
     "scale": 1,
     "foot_origin": false,
     "up_axis": "Y",
-    "forward_axis": "+Z"
+    "forward_axis": "+Z",
+    "animation_path": "/assets/monsters/m174-imp/model/game/m174-imp-hv-motion-v3.glb?motion=02b5e2a036e9",
+    "sizing_clip": "Idle"
   },
   "animations": {
     "idle": {
-      "clip": "Idle",
+      "clip": "HV_174_Idle",
       "loop": true
     },
     "walk": {
-      "clip": "Move",
+      "clip": "HV_174_Walk",
       "loop": true,
       "playback_speed": 1
     },
     "attack": {
-      "clip": "Cast",
+      "clip": "HV_174_Attack",
       "loop": false,
-      "source_start": 1.042,
-      "source_end": 1.417,
       "attack_sound_time": 0.0,
-      "hit_time": 0.295,
+      "hit_time": 0.21,
       "windup_time": 0.0,
       "recovery_end": 0.375,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5833
     },
     "hit": {
-      "clip": "Hit",
+      "clip": "HV_174_Hit",
       "loop": false
     },
     "death": {
-      "clip": "Dead",
+      "clip": "HV_174_Death",
       "loop": false,
       "presentation_duration_ms": 1200,
       "playback_speed": 1.333
     },
     "attack_close": {
-      "clip": "Attack",
+      "clip": "HV_174_Attack",
       "loop": false,
-      "source_start": 0.167,
-      "source_end": 0.542,
-      "attack_sound_time": 0.078,
-      "hit_time": 0.208,
-      "windup_time": 0.078,
-      "recovery_end": 0.375,
-      "playback_speed": 1
-    },
-    "attack_far": {
-      "clip": "Cast",
-      "loop": false,
-      "source_start": 1.042,
-      "source_end": 1.417,
       "attack_sound_time": 0.0,
-      "hit_time": 0.295,
+      "hit_time": 0.21,
       "windup_time": 0.0,
       "recovery_end": 0.375,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5833
+    },
+    "attack_far": {
+      "clip": "HV_174_Attack",
+      "loop": false,
+      "attack_sound_time": 0.0,
+      "hit_time": 0.21,
+      "windup_time": 0.0,
+      "recovery_end": 0.375,
+      "playback_speed": 1,
+      "contact_phase": 0.5833
+    },
+    "special": {
+      "curse": {
+        "loop": false,
+        "clip": "HV_174_React_CurseProc",
+        "trigger": {
+          "cue": "curse"
+        },
+        "mode": "follow",
+        "presentation_duration_ms": 420
+      }
     }
   },
   "sounds": {
@@ -99,5 +109,23 @@
       "Dead",
       "Spawn"
     ]
+  },
+  "species_motion": {
+    "version": 3,
+    "fps": 30,
+    "script": "scripts/blender/build_species_motion.py",
+    "recipe": "species_roster_a.py#StarclothImp",
+    "source": "public/assets/monsters/m174-imp/model/game/m174-imp-motion-v2.glb",
+    "blend_path": "public/assets/monsters/m174-imp/model/blender/m174-imp-hv-motion-v3.blend",
+    "animation_glb": "public/assets/monsters/m174-imp/model/game/m174-imp-hv-motion-v3.glb",
+    "clips": [
+      "HV_174_Idle",
+      "HV_174_Walk",
+      "HV_174_Attack",
+      "HV_174_Hit",
+      "HV_174_Death",
+      "HV_174_React_CurseProc"
+    ],
+    "tile_model_units": 1.1344
   }
 }

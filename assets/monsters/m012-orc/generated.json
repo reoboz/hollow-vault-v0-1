@@ -15,33 +15,37 @@
     "scale": 1,
     "foot_origin": true,
     "up_axis": "Y",
-    "forward_axis": "+Z"
+    "forward_axis": "+Z",
+    "animation_path": "/assets/monsters/m012-orc/model/game/m012-orc-hv-motion-v3.glb?motion=cbc0361b15fe",
+    "sizing_clip": "Quality_Idle"
   },
   "animations": {
     "idle": {
-      "clip": "Quality_Idle",
+      "clip": "HV_12_Idle",
       "loop": true
     },
     "walk": {
-      "clip": "Walking",
+      "clip": "HV_12_Walk",
       "loop": true,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "ground_locked": true
     },
     "attack": {
-      "clip": "Quality_Attack",
+      "clip": "HV_12_Attack",
       "loop": false,
       "attack_sound_time": 0.08,
       "hit_time": 0.21,
       "windup_time": 0.08,
       "recovery_end": 0.36,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5833
     },
     "hit": {
-      "clip": "Quality_Hit",
+      "clip": "HV_12_Hit",
       "loop": false
     },
     "death": {
-      "clip": "Quality_Death",
+      "clip": "HV_12_Death",
       "loop": false,
       "presentation_duration_ms": 1000
     }
@@ -73,5 +77,22 @@
     "version": 2,
     "fps": 30,
     "authored": false
+  },
+  "species_motion": {
+    "version": 3,
+    "fps": 30,
+    "script": "scripts/blender/build_species_motion.py",
+    "recipe": "species_roster_a.py#Orc",
+    "source": "public/assets/monsters/m012-orc/model/game/m012-orc-motion-v2.glb",
+    "blend_path": "public/assets/monsters/m012-orc/model/blender/m012-orc-hv-motion-v3.blend",
+    "animation_glb": "public/assets/monsters/m012-orc/model/game/m012-orc-hv-motion-v3.glb",
+    "clips": [
+      "HV_12_Idle",
+      "HV_12_Walk",
+      "HV_12_Attack",
+      "HV_12_Hit",
+      "HV_12_Death"
+    ],
+    "tile_model_units": 2.3754
   }
 }

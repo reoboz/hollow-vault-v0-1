@@ -15,34 +15,98 @@
     "scale": 1,
     "foot_origin": true,
     "up_axis": "Y",
-    "forward_axis": "+Z"
+    "forward_axis": "+Z",
+    "animation_path": "/assets/monsters/m050-dragon/model/game/m050-dragon-hv-motion-v3.glb?motion=f0ee5869c14f",
+    "sizing_clip": "Quality_Idle"
   },
   "animations": {
     "idle": {
-      "clip": "Quality_Idle",
+      "clip": "HV_50_Idle",
       "loop": true
     },
     "walk": {
-      "clip": "Quality_Walk",
-      "loop": true
+      "clip": "HV_50_Walk",
+      "loop": true,
+      "playback_speed": 1,
+      "ground_locked": true
     },
     "attack": {
-      "clip": "Quality_Attack",
+      "clip": "HV_50_Attack",
       "loop": false,
       "attack_sound_time": 0.08,
       "hit_time": 0.21,
       "windup_time": 0.08,
       "recovery_end": 0.36,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5833
     },
     "hit": {
-      "clip": "Quality_Hit",
+      "clip": "HV_50_Hit",
       "loop": false
     },
     "death": {
-      "clip": "Quality_Death",
+      "clip": "HV_50_Death",
       "loop": false,
       "presentation_duration_ms": 1000
+    },
+    "special": {
+      "charge_windup": {
+        "loop": false,
+        "clip": "HV_50_Special_Breath_Windup",
+        "trigger": {
+          "charge": "start"
+        },
+        "mode": "attack",
+        "lunge": false,
+        "attack_sound_time": 0.08,
+        "hit_time": 0.21,
+        "contact_phase": 0.5833,
+        "windup_time": 0.08,
+        "recovery_end": 0.36
+      },
+      "charge_hold": {
+        "loop": true,
+        "clip": "HV_50_Special_Breath_Hold",
+        "trigger": {
+          "hold": "charge"
+        }
+      },
+      "charge_execute": {
+        "loop": false,
+        "clip": "HV_50_Special_Breath",
+        "trigger": {
+          "charge": "release",
+          "log": [
+            "ダンジョンドラゴンのブレスが前方を"
+          ]
+        },
+        "mode": "attack",
+        "create": true,
+        "attack_sound_time": 0.08,
+        "hit_time": 0.21,
+        "contact_phase": 0.5833,
+        "windup_time": 0.08,
+        "recovery_end": 0.36
+      },
+      "charge_execute_empowered": {
+        "loop": false,
+        "clip": "HV_50_Special_Breath_Empowered",
+        "priority": 1,
+        "create": true,
+        "mode": "attack",
+        "trigger": {
+          "charge": "release",
+          "log": [
+            "ダンジョンドラゴンのブレスが前方を"
+          ],
+          "hp_below": 0.5
+        },
+        "attack_sound_time": 0.08,
+        "hit_time": 0.21,
+        "contact_phase": 0.5833,
+        "windup_time": 0.08,
+        "recovery_end": 0.36
+      }
     }
   },
   "sounds": {
@@ -71,5 +135,26 @@
       "Hit",
       "Death"
     ]
+  },
+  "species_motion": {
+    "version": 3,
+    "fps": 30,
+    "script": "scripts/blender/build_species_motion.py",
+    "recipe": "species_roster_b.py#DungeonDragon",
+    "source": "public/assets/monsters/m050-dragon/model/game/m050-dragon-motion-v2.glb",
+    "blend_path": "public/assets/monsters/m050-dragon/model/blender/m050-dragon-hv-motion-v3.blend",
+    "animation_glb": "public/assets/monsters/m050-dragon/model/game/m050-dragon-hv-motion-v3.glb",
+    "clips": [
+      "HV_50_Idle",
+      "HV_50_Walk",
+      "HV_50_Attack",
+      "HV_50_Hit",
+      "HV_50_Death",
+      "HV_50_Special_Breath_Windup",
+      "HV_50_Special_Breath_Hold",
+      "HV_50_Special_Breath",
+      "HV_50_Special_Breath_Empowered"
+    ],
+    "tile_model_units": 0.7983
   }
 }

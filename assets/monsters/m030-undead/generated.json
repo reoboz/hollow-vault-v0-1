@@ -15,34 +15,49 @@
     "scale": 1,
     "foot_origin": true,
     "up_axis": "Y",
-    "forward_axis": "+Z"
+    "forward_axis": "+Z",
+    "animation_path": "/assets/monsters/m030-undead/model/game/m030-undead-hv-motion-v3.glb?motion=f4df2bb31852",
+    "sizing_clip": "Quality_Idle"
   },
   "animations": {
     "idle": {
-      "clip": "Quality_Idle",
+      "clip": "HV_30_Idle",
       "loop": true
     },
     "walk": {
-      "clip": "Quality_Walk",
-      "loop": true
+      "clip": "HV_30_Walk",
+      "loop": true,
+      "playback_speed": 1,
+      "ground_locked": true
     },
     "attack": {
-      "clip": "Quality_Attack",
+      "clip": "HV_30_Attack",
       "loop": false,
       "attack_sound_time": 0.08,
       "hit_time": 0.21,
       "windup_time": 0.08,
       "recovery_end": 0.36,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5833
     },
     "hit": {
-      "clip": "Quality_Hit",
+      "clip": "HV_30_Hit",
       "loop": false
     },
     "death": {
-      "clip": "Quality_Death",
+      "clip": "HV_30_Death",
       "loop": false,
       "presentation_duration_ms": 1000
+    },
+    "special": {
+      "summon": {
+        "loop": false,
+        "clip": "HV_30_Special_Summon",
+        "trigger": {
+          "summon": true
+        },
+        "mode": "summon"
+      }
     }
   },
   "sounds": {
@@ -71,5 +86,23 @@
       "Hit",
       "Death"
     ]
+  },
+  "species_motion": {
+    "version": 3,
+    "fps": 30,
+    "script": "scripts/blender/build_species_motion.py",
+    "recipe": "species_roster_b.py#Necromancer",
+    "source": "public/assets/monsters/m030-undead/model/game/m030-undead-motion-v2.glb",
+    "blend_path": "public/assets/monsters/m030-undead/model/blender/m030-undead-hv-motion-v3.blend",
+    "animation_glb": "public/assets/monsters/m030-undead/model/game/m030-undead-hv-motion-v3.glb",
+    "clips": [
+      "HV_30_Idle",
+      "HV_30_Walk",
+      "HV_30_Attack",
+      "HV_30_Hit",
+      "HV_30_Death",
+      "HV_30_Special_Summon"
+    ],
+    "tile_model_units": 1.0357
   }
 }

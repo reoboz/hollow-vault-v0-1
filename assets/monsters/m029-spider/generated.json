@@ -15,34 +15,53 @@
     "scale": 1,
     "foot_origin": true,
     "up_axis": "Y",
-    "forward_axis": "+Z"
+    "forward_axis": "+Z",
+    "animation_path": "/assets/monsters/m029-spider/model/game/m029-spider-hv-motion-v3.glb?motion=a7ac9b9336f2",
+    "sizing_clip": "Quality_Idle"
   },
   "animations": {
     "idle": {
-      "clip": "Quality_Idle",
+      "clip": "HV_29_Idle",
       "loop": true
     },
     "walk": {
-      "clip": "Quality_Walk",
-      "loop": true
+      "clip": "HV_29_Walk",
+      "loop": true,
+      "playback_speed": 1,
+      "ground_locked": true
     },
     "attack": {
-      "clip": "Quality_Attack",
+      "clip": "HV_29_Attack",
       "loop": false,
       "attack_sound_time": 0.08,
       "hit_time": 0.21,
       "windup_time": 0.08,
       "recovery_end": 0.36,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5833
     },
     "hit": {
-      "clip": "Quality_Hit",
+      "clip": "HV_29_Hit",
       "loop": false
     },
     "death": {
-      "clip": "Quality_Death",
+      "clip": "HV_29_Death",
       "loop": false,
       "presentation_duration_ms": 1000
+    },
+    "special": {
+      "web": {
+        "loop": false,
+        "clip": "HV_29_Special_Web",
+        "trigger": {
+          "log": [
+            "蜘蛛の女王が周囲に粘つく糸床"
+          ]
+        },
+        "mode": "standalone",
+        "presentation_duration_ms": 500,
+        "lunge": false
+      }
     }
   },
   "sounds": {
@@ -71,5 +90,23 @@
       "Hit",
       "Death"
     ]
+  },
+  "species_motion": {
+    "version": 3,
+    "fps": 30,
+    "script": "scripts/blender/build_species_motion.py",
+    "recipe": "species_roster_b.py#SpiderQueen",
+    "source": "public/assets/monsters/m029-spider/model/game/m029-spider-motion-v2.glb",
+    "blend_path": "public/assets/monsters/m029-spider/model/blender/m029-spider-hv-motion-v3.blend",
+    "animation_glb": "public/assets/monsters/m029-spider/model/game/m029-spider-hv-motion-v3.glb",
+    "clips": [
+      "HV_29_Idle",
+      "HV_29_Walk",
+      "HV_29_Attack",
+      "HV_29_Hit",
+      "HV_29_Death",
+      "HV_29_Special_Web"
+    ],
+    "tile_model_units": 1.1151
   }
 }

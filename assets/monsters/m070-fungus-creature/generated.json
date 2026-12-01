@@ -15,34 +15,50 @@
     "scale": 1,
     "foot_origin": true,
     "up_axis": "Y",
-    "forward_axis": "+Z"
+    "forward_axis": "+Z",
+    "animation_path": "/assets/monsters/m070-fungus-creature/model/game/m070-fungus-creature-hv-motion-v3.glb?motion=e0bd329523e3",
+    "sizing_clip": "Quality_Idle"
   },
   "animations": {
     "idle": {
-      "clip": "Quality_Idle",
+      "clip": "HV_70_Idle",
       "loop": true
     },
     "walk": {
-      "clip": "Quality_Walk",
-      "loop": true
+      "clip": "HV_70_Walk",
+      "loop": true,
+      "playback_speed": 1,
+      "ground_locked": true
     },
     "attack": {
-      "clip": "Quality_Attack",
+      "clip": "HV_70_Attack",
       "loop": false,
       "attack_sound_time": 0.08,
       "hit_time": 0.21,
       "windup_time": 0.08,
       "recovery_end": 0.36,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5833
     },
     "hit": {
-      "clip": "Quality_Hit",
+      "clip": "HV_70_Hit",
       "loop": false
     },
     "death": {
-      "clip": "Quality_Death",
+      "clip": "HV_70_Death",
       "loop": false,
       "presentation_duration_ms": 1000
+    },
+    "special": {
+      "heal_reduction": {
+        "loop": false,
+        "clip": "HV_70_Special_HealReduction",
+        "trigger": {
+          "cue": "heal-reduction"
+        },
+        "mode": "follow",
+        "presentation_duration_ms": 420
+      }
     }
   },
   "sounds": {
@@ -71,5 +87,23 @@
     "version": 2,
     "fps": 30,
     "authored": true
+  },
+  "species_motion": {
+    "version": 3,
+    "fps": 30,
+    "script": "scripts/blender/build_species_motion.py",
+    "recipe": "species_roster_a.py#SporeCrownTroll",
+    "source": "../hub-concept-plaza/online-dungeon-roguelike/public/assets/monsters/m070-fungus-creature/model/blender/m070-fungus-creature-motion-v2.blend",
+    "blend_path": "public/assets/monsters/m070-fungus-creature/model/blender/m070-fungus-creature-hv-motion-v3.blend",
+    "animation_glb": "public/assets/monsters/m070-fungus-creature/model/game/m070-fungus-creature-hv-motion-v3.glb",
+    "clips": [
+      "HV_70_Idle",
+      "HV_70_Walk",
+      "HV_70_Attack",
+      "HV_70_Hit",
+      "HV_70_Death",
+      "HV_70_Special_HealReduction"
+    ],
+    "tile_model_units": 1.0723
   }
 }

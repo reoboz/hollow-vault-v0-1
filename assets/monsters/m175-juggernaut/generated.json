@@ -15,38 +15,57 @@
     "scale": 1,
     "foot_origin": false,
     "up_axis": "Y",
-    "forward_axis": "+Z"
+    "forward_axis": "+Z",
+    "animation_path": "/assets/monsters/m175-juggernaut/model/game/m175-juggernaut-hv-motion-v3.glb?motion=f7684e7b4a37",
+    "sizing_clip": "Idle"
   },
   "animations": {
     "idle": {
-      "clip": "Idle",
+      "clip": "HV_175_Idle",
       "loop": true
     },
     "walk": {
-      "clip": "Move",
+      "clip": "HV_175_Walk",
       "loop": true,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "ground_locked": true
     },
     "attack": {
-      "clip": "Attack",
+      "clip": "HV_175_Attack",
       "loop": false,
-      "source_start": 0.333,
-      "source_end": 0.708,
       "attack_sound_time": 0.078,
-      "hit_time": 0.208,
+      "hit_time": 0.21,
       "windup_time": 0.078,
       "recovery_end": 0.375,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5833
     },
     "hit": {
-      "clip": "Hit",
+      "clip": "HV_175_Hit",
       "loop": false
     },
     "death": {
-      "clip": "Dead",
+      "clip": "HV_175_Death",
       "loop": false,
       "presentation_duration_ms": 1200,
       "playback_speed": 1.667
+    },
+    "special": {
+      "chain_smash": {
+        "loop": false,
+        "clip": "HV_175_Special_ChainSmash",
+        "trigger": {
+          "log": [
+            "鎖縛のジャガーノートの強打"
+          ]
+        },
+        "mode": "attack",
+        "attack_sound_time": 0.08,
+        "hit_time": 0.21,
+        "contact_phase": 0.5833,
+        "windup_time": 0.08,
+        "recovery_end": 0.36
+      }
     }
   },
   "sounds": {
@@ -77,5 +96,23 @@
       "Dead",
       "Spawn"
     ]
+  },
+  "species_motion": {
+    "version": 3,
+    "fps": 30,
+    "script": "scripts/blender/build_species_motion.py",
+    "recipe": "species_roster_b.py#Juggernaut",
+    "source": "public/assets/monsters/m175-juggernaut/model/game/m175-juggernaut-motion-v2.glb",
+    "blend_path": "public/assets/monsters/m175-juggernaut/model/blender/m175-juggernaut-hv-motion-v3.blend",
+    "animation_glb": "public/assets/monsters/m175-juggernaut/model/game/m175-juggernaut-hv-motion-v3.glb",
+    "clips": [
+      "HV_175_Idle",
+      "HV_175_Walk",
+      "HV_175_Attack",
+      "HV_175_Hit",
+      "HV_175_Death",
+      "HV_175_Special_ChainSmash"
+    ],
+    "tile_model_units": 0.9488
   }
 }

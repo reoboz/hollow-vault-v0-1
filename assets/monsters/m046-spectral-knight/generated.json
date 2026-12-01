@@ -15,34 +15,51 @@
     "scale": 1,
     "foot_origin": true,
     "up_axis": "Y",
-    "forward_axis": "+Z"
+    "forward_axis": "+Z",
+    "animation_path": "/assets/monsters/m046-spectral-knight/model/game/m046-spectral-knight-hv-motion-v3.glb?motion=eae7ecb7d655",
+    "sizing_clip": "Quality_Idle"
   },
   "animations": {
     "idle": {
-      "clip": "Quality_Idle",
+      "clip": "HV_46_Idle",
       "loop": true
     },
     "walk": {
-      "clip": "Quality_Walk",
-      "loop": true
+      "clip": "HV_46_Walk",
+      "loop": true,
+      "playback_speed": 1,
+      "ground_locked": true
     },
     "attack": {
-      "clip": "Quality_Attack",
+      "clip": "HV_46_Attack",
       "loop": false,
       "attack_sound_time": 0.08,
       "hit_time": 0.21,
       "windup_time": 0.08,
       "recovery_end": 0.36,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5833
     },
     "hit": {
-      "clip": "Quality_Hit",
+      "clip": "HV_46_Hit",
       "loop": false
     },
     "death": {
-      "clip": "Quality_Death",
+      "clip": "HV_46_Death",
       "loop": false,
       "presentation_duration_ms": 1000
+    },
+    "special": {
+      "dodge": {
+        "loop": false,
+        "clip": "HV_46_React_Dodge",
+        "trigger": {
+          "effect_at_self": "回避"
+        },
+        "mode": "hit",
+        "create": true,
+        "presentation_duration_ms": 320
+      }
     }
   },
   "sounds": {
@@ -71,5 +88,23 @@
       "Hit",
       "Death"
     ]
+  },
+  "species_motion": {
+    "version": 3,
+    "fps": 30,
+    "script": "scripts/blender/build_species_motion.py",
+    "recipe": "species_roster_b.py#PhantomKnight",
+    "source": "public/assets/monsters/m046-spectral-knight/model/game/m046-spectral-knight-motion-v2.glb",
+    "blend_path": "public/assets/monsters/m046-spectral-knight/model/blender/m046-spectral-knight-hv-motion-v3.blend",
+    "animation_glb": "public/assets/monsters/m046-spectral-knight/model/game/m046-spectral-knight-hv-motion-v3.glb",
+    "clips": [
+      "HV_46_Idle",
+      "HV_46_Walk",
+      "HV_46_Attack",
+      "HV_46_Hit",
+      "HV_46_Death",
+      "HV_46_React_Dodge"
+    ],
+    "tile_model_units": 0.9227
   }
 }

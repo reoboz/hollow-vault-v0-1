@@ -15,35 +15,50 @@
     "scale": 1,
     "foot_origin": true,
     "up_axis": "Y",
-    "forward_axis": "+Z"
+    "forward_axis": "+Z",
+    "animation_path": "/assets/monsters/m014-undead/model/game/m014-undead-hv-motion-v3.glb?motion=2a2617330530",
+    "sizing_clip": "Quality_Idle"
   },
   "animations": {
     "idle": {
-      "clip": "Quality_Idle",
+      "clip": "HV_14_Idle",
       "loop": true
     },
     "walk": {
-      "clip": "Walking",
+      "clip": "HV_14_Walk",
       "loop": true,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "ground_locked": true
     },
     "attack": {
-      "clip": "Quality_Attack",
+      "clip": "HV_14_Attack",
       "loop": false,
       "attack_sound_time": 0.08,
       "hit_time": 0.21,
       "windup_time": 0.08,
       "recovery_end": 0.36,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5833
     },
     "hit": {
-      "clip": "Quality_Hit",
+      "clip": "HV_14_Hit",
       "loop": false
     },
     "death": {
-      "clip": "Quality_Death",
+      "clip": "HV_14_Death",
       "loop": false,
       "presentation_duration_ms": 1000
+    },
+    "special": {
+      "revive": {
+        "loop": false,
+        "clip": "HV_14_Special_Revive",
+        "trigger": {
+          "flag": "revived"
+        },
+        "mode": "hit",
+        "presentation_duration_ms": 600
+      }
     }
   },
   "sounds": {
@@ -73,5 +88,23 @@
     "version": 2,
     "fps": 30,
     "authored": false
+  },
+  "species_motion": {
+    "version": 3,
+    "fps": 30,
+    "script": "scripts/blender/build_species_motion.py",
+    "recipe": "species_roster_b.py#Skeleton",
+    "source": "public/assets/monsters/m014-undead/model/game/m014-undead-motion-v2.glb",
+    "blend_path": "public/assets/monsters/m014-undead/model/blender/m014-undead-hv-motion-v3.blend",
+    "animation_glb": "public/assets/monsters/m014-undead/model/game/m014-undead-hv-motion-v3.glb",
+    "clips": [
+      "HV_14_Idle",
+      "HV_14_Walk",
+      "HV_14_Attack",
+      "HV_14_Hit",
+      "HV_14_Death",
+      "HV_14_Special_Revive"
+    ],
+    "tile_model_units": 1.5711
   }
 }

@@ -15,60 +15,70 @@
     "scale": 1,
     "foot_origin": false,
     "up_axis": "Y",
-    "forward_axis": "+Z"
+    "forward_axis": "+Z",
+    "animation_path": "/assets/monsters/m172-wisp/model/game/m172-wisp-hv-motion-v3.glb?motion=fdca5ed3bda3",
+    "sizing_clip": "Idle"
   },
   "animations": {
     "idle": {
-      "clip": "Idle",
+      "clip": "HV_172_Idle",
       "loop": true
     },
     "walk": {
-      "clip": "Move",
+      "clip": "HV_172_Walk",
       "loop": true,
       "playback_speed": 1
     },
     "attack": {
-      "clip": "Cast",
+      "clip": "HV_172_Attack",
       "loop": false,
-      "source_start": 1.0,
-      "source_end": 1.375,
       "attack_sound_time": 0.0,
-      "hit_time": 0.295,
+      "hit_time": 0.21,
       "windup_time": 0.0,
       "recovery_end": 0.375,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5833
     },
     "hit": {
-      "clip": "Hit",
+      "clip": "HV_172_Hit",
       "loop": false
     },
     "death": {
-      "clip": "Dead",
+      "clip": "HV_172_Death",
       "loop": false,
       "presentation_duration_ms": 1200,
       "playback_speed": 1.111
     },
     "attack_close": {
-      "clip": "Attack",
+      "clip": "HV_172_Attack",
       "loop": false,
-      "source_start": 0.208,
-      "source_end": 0.583,
-      "attack_sound_time": 0.078,
-      "hit_time": 0.208,
-      "windup_time": 0.078,
-      "recovery_end": 0.375,
-      "playback_speed": 1
-    },
-    "attack_far": {
-      "clip": "Cast",
-      "loop": false,
-      "source_start": 1.0,
-      "source_end": 1.375,
       "attack_sound_time": 0.0,
-      "hit_time": 0.295,
+      "hit_time": 0.21,
       "windup_time": 0.0,
       "recovery_end": 0.375,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5833
+    },
+    "attack_far": {
+      "clip": "HV_172_Attack",
+      "loop": false,
+      "attack_sound_time": 0.0,
+      "hit_time": 0.21,
+      "windup_time": 0.0,
+      "recovery_end": 0.375,
+      "playback_speed": 1,
+      "contact_phase": 0.5833
+    },
+    "special": {
+      "curse": {
+        "loop": false,
+        "clip": "HV_172_React_CurseProc",
+        "trigger": {
+          "cue": "curse"
+        },
+        "mode": "follow",
+        "presentation_duration_ms": 420
+      }
     }
   },
   "sounds": {
@@ -99,5 +109,23 @@
       "Dead",
       "Spawn"
     ]
+  },
+  "species_motion": {
+    "version": 3,
+    "fps": 30,
+    "script": "scripts/blender/build_species_motion.py",
+    "recipe": "species_roster_a.py#AzureWisp",
+    "source": "public/assets/monsters/m172-wisp/model/game/m172-wisp-motion-v2.glb",
+    "blend_path": "public/assets/monsters/m172-wisp/model/blender/m172-wisp-hv-motion-v3.blend",
+    "animation_glb": "public/assets/monsters/m172-wisp/model/game/m172-wisp-hv-motion-v3.glb",
+    "clips": [
+      "HV_172_Idle",
+      "HV_172_Walk",
+      "HV_172_Attack",
+      "HV_172_Hit",
+      "HV_172_Death",
+      "HV_172_React_CurseProc"
+    ],
+    "tile_model_units": 1.0123
   }
 }

@@ -15,60 +15,73 @@
     "scale": 1,
     "foot_origin": false,
     "up_axis": "Y",
-    "forward_axis": "+Z"
+    "forward_axis": "+Z",
+    "animation_path": "/assets/monsters/m178-keymaster/model/game/m178-keymaster-hv-motion-v3.glb?motion=5bed5d55c38b",
+    "sizing_clip": "Idle"
   },
   "animations": {
     "idle": {
-      "clip": "Idle",
+      "clip": "HV_178_Idle",
       "loop": true
     },
     "walk": {
-      "clip": "Move",
+      "clip": "HV_178_Walk",
       "loop": true,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "ground_locked": true
     },
     "attack": {
-      "clip": "Cast",
+      "clip": "HV_178_Attack",
       "loop": false,
-      "source_start": 1.042,
-      "source_end": 1.417,
       "attack_sound_time": 0.0,
-      "hit_time": 0.295,
+      "hit_time": 0.21,
       "windup_time": 0.0,
       "recovery_end": 0.375,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5833
     },
     "hit": {
-      "clip": "Hit",
+      "clip": "HV_178_Hit",
       "loop": false
     },
     "death": {
-      "clip": "Dead",
+      "clip": "HV_178_Death",
       "loop": false,
       "presentation_duration_ms": 1200,
       "playback_speed": 1.667
     },
     "attack_close": {
-      "clip": "Attack",
+      "clip": "HV_178_Attack",
       "loop": false,
-      "source_start": 0.333,
-      "source_end": 0.708,
-      "attack_sound_time": 0.078,
-      "hit_time": 0.208,
-      "windup_time": 0.078,
-      "recovery_end": 0.375,
-      "playback_speed": 1
-    },
-    "attack_far": {
-      "clip": "Cast",
-      "loop": false,
-      "source_start": 1.042,
-      "source_end": 1.417,
       "attack_sound_time": 0.0,
-      "hit_time": 0.295,
+      "hit_time": 0.21,
       "windup_time": 0.0,
       "recovery_end": 0.375,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5833
+    },
+    "attack_far": {
+      "clip": "HV_178_Attack",
+      "loop": false,
+      "attack_sound_time": 0.0,
+      "hit_time": 0.21,
+      "windup_time": 0.0,
+      "recovery_end": 0.375,
+      "playback_speed": 1,
+      "contact_phase": 0.5833
+    },
+    "special": {
+      "key_seal": {
+        "loop": false,
+        "clip": "HV_178_Special_KeySeal",
+        "trigger": {
+          "log": [
+            "気絶した。次の行動を封じられる"
+          ]
+        },
+        "mode": "follow",
+        "presentation_duration_ms": 450
+      }
     }
   },
   "sounds": {
@@ -99,5 +112,23 @@
       "Dead",
       "Spawn"
     ]
+  },
+  "species_motion": {
+    "version": 3,
+    "fps": 30,
+    "script": "scripts/blender/build_species_motion.py",
+    "recipe": "species_roster_b.py#Keymaster",
+    "source": "public/assets/monsters/m178-keymaster/model/game/m178-keymaster-motion-v2.glb",
+    "blend_path": "public/assets/monsters/m178-keymaster/model/blender/m178-keymaster-hv-motion-v3.blend",
+    "animation_glb": "public/assets/monsters/m178-keymaster/model/game/m178-keymaster-hv-motion-v3.glb",
+    "clips": [
+      "HV_178_Idle",
+      "HV_178_Walk",
+      "HV_178_Attack",
+      "HV_178_Hit",
+      "HV_178_Death",
+      "HV_178_Special_KeySeal"
+    ],
+    "tile_model_units": 1.0314
   }
 }

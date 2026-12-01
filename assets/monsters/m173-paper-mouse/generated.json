@@ -15,38 +15,51 @@
     "scale": 1,
     "foot_origin": false,
     "up_axis": "Y",
-    "forward_axis": "+Z"
+    "forward_axis": "+Z",
+    "animation_path": "/assets/monsters/m173-paper-mouse/model/game/m173-paper-mouse-hv-motion-v3.glb?motion=0c2dd9db0831",
+    "sizing_clip": "Idle"
   },
   "animations": {
     "idle": {
-      "clip": "Idle",
+      "clip": "HV_173_Idle",
       "loop": true
     },
     "walk": {
-      "clip": "Move",
+      "clip": "HV_173_Walk",
       "loop": true,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "ground_locked": true
     },
     "attack": {
-      "clip": "Attack",
+      "clip": "HV_173_Attack",
       "loop": false,
-      "source_start": 0.167,
-      "source_end": 0.542,
       "attack_sound_time": 0.078,
-      "hit_time": 0.208,
+      "hit_time": 0.21,
       "windup_time": 0.078,
       "recovery_end": 0.375,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5833
     },
     "hit": {
-      "clip": "Hit",
+      "clip": "HV_173_Hit",
       "loop": false
     },
     "death": {
-      "clip": "Dead",
+      "clip": "HV_173_Death",
       "loop": false,
       "presentation_duration_ms": 1200,
       "playback_speed": 1.111
+    },
+    "special": {
+      "react_curse_proc": {
+        "loop": false,
+        "clip": "HV_173_React_CurseProc",
+        "trigger": {
+          "cue": "curse"
+        },
+        "mode": "follow",
+        "presentation_duration_ms": 420
+      }
     }
   },
   "sounds": {
@@ -77,5 +90,23 @@
       "Dead",
       "Spawn"
     ]
+  },
+  "species_motion": {
+    "version": 3,
+    "fps": 30,
+    "script": "scripts/blender/build_species_motion.py",
+    "recipe": "species_motion_recipes.py#PaperMouse",
+    "source": "public/assets/monsters/m173-paper-mouse/model/game/m173-paper-mouse-motion-v2.glb",
+    "blend_path": "public/assets/monsters/m173-paper-mouse/model/blender/m173-paper-mouse-hv-motion-v3.blend",
+    "animation_glb": "public/assets/monsters/m173-paper-mouse/model/game/m173-paper-mouse-hv-motion-v3.glb",
+    "clips": [
+      "HV_173_Idle",
+      "HV_173_Walk",
+      "HV_173_Attack",
+      "HV_173_Hit",
+      "HV_173_Death",
+      "HV_173_React_CurseProc"
+    ],
+    "tile_model_units": 1.4768
   }
 }

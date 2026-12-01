@@ -15,34 +15,79 @@
     "scale": 1,
     "foot_origin": true,
     "up_axis": "Y",
-    "forward_axis": "+Z"
+    "forward_axis": "+Z",
+    "animation_path": "/assets/monsters/m047-dragonkin/model/game/m047-dragonkin-hv-motion-v3.glb?motion=18411e3b42cf",
+    "sizing_clip": "Quality_Idle"
   },
   "animations": {
     "idle": {
-      "clip": "Quality_Idle",
+      "clip": "HV_47_Idle",
       "loop": true
     },
     "walk": {
-      "clip": "Quality_Walk",
-      "loop": true
+      "clip": "HV_47_Walk",
+      "loop": true,
+      "playback_speed": 1,
+      "ground_locked": true
     },
     "attack": {
-      "clip": "Quality_Attack",
+      "clip": "HV_47_Attack",
       "loop": false,
       "attack_sound_time": 0.08,
       "hit_time": 0.21,
       "windup_time": 0.08,
       "recovery_end": 0.36,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5833
     },
     "hit": {
-      "clip": "Quality_Hit",
+      "clip": "HV_47_Hit",
       "loop": false
     },
     "death": {
-      "clip": "Quality_Death",
+      "clip": "HV_47_Death",
       "loop": false,
       "presentation_duration_ms": 1000
+    },
+    "special": {
+      "charge_windup": {
+        "loop": false,
+        "clip": "HV_47_Special_Breath_Windup",
+        "trigger": {
+          "charge": "start"
+        },
+        "mode": "attack",
+        "lunge": false,
+        "attack_sound_time": 0.08,
+        "hit_time": 0.21,
+        "contact_phase": 0.5833,
+        "windup_time": 0.08,
+        "recovery_end": 0.36
+      },
+      "charge_hold": {
+        "loop": true,
+        "clip": "HV_47_Special_Breath_Hold",
+        "trigger": {
+          "hold": "charge"
+        }
+      },
+      "charge_execute": {
+        "loop": false,
+        "clip": "HV_47_Special_Breath",
+        "trigger": {
+          "charge": "release",
+          "log": [
+            "ドラゴニュートのブレスが前方を"
+          ]
+        },
+        "mode": "attack",
+        "create": true,
+        "attack_sound_time": 0.08,
+        "hit_time": 0.21,
+        "contact_phase": 0.5833,
+        "windup_time": 0.08,
+        "recovery_end": 0.36
+      }
     }
   },
   "sounds": {
@@ -71,5 +116,25 @@
       "Hit",
       "Death"
     ]
+  },
+  "species_motion": {
+    "version": 3,
+    "fps": 30,
+    "script": "scripts/blender/build_species_motion.py",
+    "recipe": "species_roster_b.py#Dragonkin",
+    "source": "public/assets/monsters/m047-dragonkin/model/game/m047-dragonkin-motion-v2.glb",
+    "blend_path": "public/assets/monsters/m047-dragonkin/model/blender/m047-dragonkin-hv-motion-v3.blend",
+    "animation_glb": "public/assets/monsters/m047-dragonkin/model/game/m047-dragonkin-hv-motion-v3.glb",
+    "clips": [
+      "HV_47_Idle",
+      "HV_47_Walk",
+      "HV_47_Attack",
+      "HV_47_Hit",
+      "HV_47_Death",
+      "HV_47_Special_Breath_Windup",
+      "HV_47_Special_Breath_Hold",
+      "HV_47_Special_Breath"
+    ],
+    "tile_model_units": 0.7852
   }
 }

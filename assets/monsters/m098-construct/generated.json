@@ -15,32 +15,37 @@
     "scale": 1,
     "foot_origin": true,
     "up_axis": "Y",
-    "forward_axis": "+Z"
+    "forward_axis": "+Z",
+    "animation_path": "/assets/monsters/m098-construct/model/game/m098-construct-hv-motion-v3.glb?motion=7f575fca041e",
+    "sizing_clip": "Quality_Idle"
   },
   "animations": {
     "idle": {
-      "clip": "Quality_Idle",
+      "clip": "HV_98_Idle",
       "loop": true
     },
     "walk": {
-      "clip": "Quality_Walk",
-      "loop": true
+      "clip": "HV_98_Walk",
+      "loop": true,
+      "playback_speed": 1,
+      "ground_locked": true
     },
     "attack": {
-      "clip": "Quality_Attack",
+      "clip": "HV_98_Attack",
       "loop": false,
       "attack_sound_time": 0.08,
       "hit_time": 0.21,
       "windup_time": 0.08,
       "recovery_end": 0.36,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5833
     },
     "hit": {
-      "clip": "Quality_Hit",
+      "clip": "HV_98_Hit",
       "loop": false
     },
     "death": {
-      "clip": "Quality_Death",
+      "clip": "HV_98_Death",
       "loop": false,
       "presentation_duration_ms": 1000
     }
@@ -71,5 +76,22 @@
     "version": 2,
     "fps": 30,
     "authored": true
+  },
+  "species_motion": {
+    "version": 3,
+    "fps": 30,
+    "script": "scripts/blender/build_species_motion.py",
+    "recipe": "species_roster_a.py#IronRageOgre",
+    "source": "../hub-concept-plaza/online-dungeon-roguelike/public/assets/monsters/m098-construct/model/blender/m098-construct-motion-v2.blend",
+    "blend_path": "public/assets/monsters/m098-construct/model/blender/m098-construct-hv-motion-v3.blend",
+    "animation_glb": "public/assets/monsters/m098-construct/model/game/m098-construct-hv-motion-v3.glb",
+    "clips": [
+      "HV_98_Idle",
+      "HV_98_Walk",
+      "HV_98_Attack",
+      "HV_98_Hit",
+      "HV_98_Death"
+    ],
+    "tile_model_units": 1.0344
   }
 }
