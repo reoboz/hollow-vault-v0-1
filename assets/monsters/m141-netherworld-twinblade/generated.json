@@ -30,13 +30,15 @@
     "attack": {
       "clip": "Attack",
       "loop": false,
-      "source_start": 0.208,
+      "source_start": 0.083,
       "source_end": 0.583,
-      "attack_sound_time": 0.078,
-      "hit_time": 0.208,
-      "windup_time": 0.078,
-      "recovery_end": 0.375,
-      "playback_speed": 1
+      "attack_sound_time": 0.09,
+      "hit_time": 0.2,
+      "windup_time": 0.09,
+      "recovery_end": 0.6,
+      "playback_speed": 1,
+      "presentation_duration_ms": 600,
+      "contact_phase": 0.333
     },
     "hit": {
       "clip": "Hit",
