@@ -21,7 +21,7 @@
   },
   "animations": {
     "idle": {
-      "clip": "HV_14_Idle",
+      "clip": "Quality_Idle",
       "loop": true
     },
     "walk": {
