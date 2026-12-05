@@ -8,6 +8,7 @@
   "scope": "./",
   "display_override": ["fullscreen", "standalone"],
   "display": "standalone",
+  "orientation": "landscape",
   "background_color": "#111714",
   "theme_color": "#111714",
   "categories": ["games"],
