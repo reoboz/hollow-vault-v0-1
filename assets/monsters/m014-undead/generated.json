@@ -44,7 +44,7 @@
       "loop": false
     },
     "death": {
-      "clip": "HV_14_Death",
+      "clip": "Quality_Death",
       "loop": false,
       "presentation_duration_ms": 1000
     },
