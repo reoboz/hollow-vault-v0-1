@@ -10,7 +10,7 @@
     "game_registration": "configured"
   },
   "model": {
-    "path": "/assets/monsters/m056-beetle/model/game/m056-beetle-motion-v2.glb?motion=a70930af13dc",
+    "path": "/assets/monsters/m056-beetle/model/game/m056-beetle-motion-v2.glb?motion=4be9c5541a9f",
     "rig_archetype": "insect",
     "scale": 1,
     "foot_origin": false,

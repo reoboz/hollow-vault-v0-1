@@ -10,7 +10,7 @@
     "game_registration": "configured"
   },
   "model": {
-    "path": "/assets/monsters/m060-fungus-creature/model/game/m060-fungus-creature-motion-v2.glb?motion=b6a0c53ca441",
+    "path": "/assets/monsters/m060-fungus-creature/model/game/m060-fungus-creature-motion-v2.glb?motion=e78b99c83353",
     "rig_archetype": "plant",
     "scale": 1,
     "foot_origin": false,
