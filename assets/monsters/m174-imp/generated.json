@@ -10,7 +10,7 @@
     "game_registration": "configured"
   },
   "model": {
-    "path": "/assets/monsters/m174-imp/model/game/m174-imp-motion-v2.glb?motion=e6332862379e",
+    "path": "/assets/monsters/m174-imp/model/game/m174-imp-motion-v2.glb?motion=aad2a5614dbd",
     "rig_archetype": "flying",
     "scale": 1,
     "foot_origin": false,

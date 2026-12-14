@@ -10,12 +10,12 @@
     "game_registration": "configured"
   },
   "model": {
-    "path": "/assets/monsters/m011-slime/model/game/m011-slime-motion-v2.glb?motion=9344497f7b1e&tex=d943810d98fc",
+    "path": "/assets/monsters/m011-slime/model/game/m011-slime-motion-v2.glb?motion=9344497f7b1e&tex=d943810d98fc&shape=2",
     "rig_archetype": "blob",
     "scale": 1,
     "foot_origin": true,
     "up_axis": "Y",
-    "forward_axis": "-Z"
+    "forward_axis": "+Z"
   },
   "animations": {
     "idle": {

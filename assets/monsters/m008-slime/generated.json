@@ -15,7 +15,7 @@
     "scale": 0.7,
     "foot_origin": true,
     "up_axis": "Y",
-    "forward_axis": "-Z"
+    "forward_axis": "+Z"
   },
   "animations": {
     "idle": {
