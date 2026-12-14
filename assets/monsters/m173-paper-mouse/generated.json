@@ -49,17 +49,6 @@
       "loop": false,
       "presentation_duration_ms": 1200,
       "playback_speed": 1.111
-    },
-    "special": {
-      "react_curse_proc": {
-        "loop": false,
-        "clip": "HV_173_React_CurseProc",
-        "trigger": {
-          "cue": "curse"
-        },
-        "mode": "follow",
-        "presentation_duration_ms": 420
-      }
     }
   },
   "sounds": {

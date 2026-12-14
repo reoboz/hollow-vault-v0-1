@@ -16,7 +16,7 @@
     "foot_origin": true,
     "up_axis": "Y",
     "forward_axis": "+Z",
-    "animation_path": "/assets/monsters/m040-hellhound/model/game/m040-hellhound-hv-motion-v3.glb?motion=5b8a56615871",
+    "animation_path": "/assets/monsters/m040-hellhound/model/game/m040-hellhound-hv-motion-v3.glb?motion=39b8f8d41f6f",
     "sizing_clip": "Quality_Idle"
   },
   "animations": {
@@ -36,9 +36,10 @@
       "attack_sound_time": 0.08,
       "hit_time": 0.21,
       "windup_time": 0.08,
-      "recovery_end": 0.36,
+      "recovery_end": 0.72,
       "playback_speed": 1,
-      "contact_phase": 0.5833
+      "contact_phase": 0.276,
+      "presentation_duration_ms": 760
     },
     "hit": {
       "clip": "HV_40_Hit",

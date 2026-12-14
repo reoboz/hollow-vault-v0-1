@@ -48,16 +48,6 @@
       "clip": "HV_65_Death",
       "loop": false,
       "presentation_duration_ms": 1000
-    },
-    "special": {
-      "react_reflect_physical": {
-        "loop": false,
-        "clip": "HV_65_React_Reflect_Physical",
-        "trigger": {
-          "cue": "physical-reflect"
-        },
-        "mode": "hit"
-      }
     }
   },
   "sounds": {

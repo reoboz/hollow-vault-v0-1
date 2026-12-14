@@ -15,7 +15,9 @@
     "scale": 1,
     "foot_origin": false,
     "up_axis": "Y",
-    "forward_axis": "+Z"
+    "forward_axis": "+Z",
+    "animation_path": "/assets/monsters/m211-bloom-witch/model/game/m211-bloom-witch-hv-motion-v3.glb?motion=e6c17dfd7e05",
+    "sizing_clip": "Idle"
   },
   "animations": {
     "idle": {
@@ -47,6 +49,28 @@
       "loop": false,
       "presentation_duration_ms": 1200,
       "playback_speed": 1.611
+    },
+    "special": {
+      "heal_lock_windup": {
+        "loop": false,
+        "clip": "HV_211_Special_HealLock_Windup",
+        "trigger": {
+          "cue": "heal-block-warning"
+        },
+        "mode": "attack",
+        "create": true,
+        "lunge": false
+      },
+      "heal_lock_release": {
+        "loop": false,
+        "clip": "HV_211_Special_HealLock_Release",
+        "trigger": {
+          "cue": "heal-block"
+        },
+        "mode": "attack",
+        "create": true,
+        "lunge": false
+      }
     }
   },
   "sounds": {
@@ -76,5 +100,19 @@
       "Dead",
       "Spawn"
     ]
+  },
+  "species_motion": {
+    "version": 3,
+    "fps": 30,
+    "script": "scripts/blender/build_species_motion.py",
+    "recipe": "species_roster_c.py#BloomWitch",
+    "source": "public/assets/monsters/m211-bloom-witch/model/game/m211-bloom-witch-motion-v2.glb",
+    "blend_path": "public/assets/monsters/m211-bloom-witch/model/blender/m211-bloom-witch-hv-motion-v3.blend",
+    "animation_glb": "public/assets/monsters/m211-bloom-witch/model/game/m211-bloom-witch-hv-motion-v3.glb",
+    "clips": [
+      "HV_211_Special_HealLock_Windup",
+      "HV_211_Special_HealLock_Release"
+    ],
+    "tile_model_units": 1.0
   }
 }

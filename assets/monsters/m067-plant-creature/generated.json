@@ -15,7 +15,9 @@
     "scale": 1,
     "foot_origin": true,
     "up_axis": "Y",
-    "forward_axis": "+Z"
+    "forward_axis": "+Z",
+    "animation_path": "/assets/monsters/m067-plant-creature/model/game/m067-plant-creature-hv-motion-v3.glb?motion=82f5727e2bfc",
+    "sizing_clip": "Quality_Idle"
   },
   "animations": {
     "idle": {
@@ -43,6 +45,44 @@
       "clip": "Quality_Death",
       "loop": false,
       "presentation_duration_ms": 1000
+    },
+    "special": {
+      "charge_windup": {
+        "loop": false,
+        "clip": "HV_67_Special_Charge_Windup",
+        "trigger": {
+          "charge": "start"
+        },
+        "mode": "attack",
+        "lunge": false,
+        "attack_sound_time": 0.08,
+        "hit_time": 0.21,
+        "contact_phase": 0.5833,
+        "windup_time": 0.08,
+        "recovery_end": 0.36
+      },
+      "charge_hold": {
+        "loop": true,
+        "clip": "HV_67_Special_Charge_Hold",
+        "trigger": {
+          "hold": "charge"
+        }
+      },
+      "charge_execute": {
+        "loop": false,
+        "clip": "HV_67_Special_Charge_Execute",
+        "trigger": {
+          "charge": "release",
+          "moved": true
+        },
+        "mode": "action",
+        "create": true,
+        "attack_sound_time": 0.08,
+        "hit_time": 0.21,
+        "contact_phase": 0.5833,
+        "windup_time": 0.08,
+        "recovery_end": 0.36
+      }
     }
   },
   "sounds": {
@@ -71,5 +111,20 @@
     "version": 2,
     "fps": 30,
     "authored": true
+  },
+  "species_motion": {
+    "version": 3,
+    "fps": 30,
+    "script": "scripts/blender/build_species_motion.py",
+    "recipe": "species_roster_c.py#SaplingCharger",
+    "source": "public/assets/monsters/m067-plant-creature/model/game/m067-plant-creature-motion-v2.glb",
+    "blend_path": "public/assets/monsters/m067-plant-creature/model/blender/m067-plant-creature-hv-motion-v3.blend",
+    "animation_glb": "public/assets/monsters/m067-plant-creature/model/game/m067-plant-creature-hv-motion-v3.glb",
+    "clips": [
+      "HV_67_Special_Charge_Windup",
+      "HV_67_Special_Charge_Hold",
+      "HV_67_Special_Charge_Execute"
+    ],
+    "tile_model_units": 1.0
   }
 }

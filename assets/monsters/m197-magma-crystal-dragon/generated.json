@@ -15,7 +15,9 @@
     "scale": 1,
     "foot_origin": false,
     "up_axis": "Y",
-    "forward_axis": "+Z"
+    "forward_axis": "+Z",
+    "animation_path": "/assets/monsters/m197-magma-crystal-dragon/model/game/m197-magma-crystal-dragon-hv-motion-v3.glb?motion=dae5970bcc8e",
+    "sizing_clip": "Idle"
   },
   "animations": {
     "idle": {
@@ -47,6 +49,16 @@
       "loop": false,
       "presentation_duration_ms": 1200,
       "playback_speed": 1.472
+    },
+    "special": {
+      "react_reflect_physical": {
+        "loop": false,
+        "clip": "HV_197_React_Reflect_Physical",
+        "trigger": {
+          "cue": "physical-reflect"
+        },
+        "mode": "hit"
+      }
     }
   },
   "sounds": {
@@ -77,5 +89,18 @@
       "Dead",
       "Spawn"
     ]
+  },
+  "species_motion": {
+    "version": 3,
+    "fps": 30,
+    "script": "scripts/blender/build_species_motion.py",
+    "recipe": "species_roster_c.py#MagmaCrystalDragon",
+    "source": "public/assets/monsters/m197-magma-crystal-dragon/model/game/m197-magma-crystal-dragon-motion-v2.glb",
+    "blend_path": "public/assets/monsters/m197-magma-crystal-dragon/model/blender/m197-magma-crystal-dragon-hv-motion-v3.blend",
+    "animation_glb": "public/assets/monsters/m197-magma-crystal-dragon/model/game/m197-magma-crystal-dragon-hv-motion-v3.glb",
+    "clips": [
+      "HV_197_React_Reflect_Physical"
+    ],
+    "tile_model_units": 1.0
   }
 }
