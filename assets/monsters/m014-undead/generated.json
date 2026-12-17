@@ -51,12 +51,16 @@
     "special": {
       "revive": {
         "loop": false,
-        "clip": "HV_14_Special_Revive",
+        "clip": "Quality_Death",
         "trigger": {
           "flag": "revived"
         },
         "mode": "hit",
-        "presentation_duration_ms": 600
+        "presentation_duration_ms": 1800,
+        "round_trip": {
+          "forward": 0.4,
+          "hold": 0.15
+        }
       }
     }
   },
