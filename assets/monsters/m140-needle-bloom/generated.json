@@ -1,0 +1,62 @@
+{
+  "monster_id": "m140-needle-bloom",
+  "game_monster_id": 140,
+  "status": {
+    "model": "ready",
+    "rigging": "ready",
+    "animations": "ready",
+    "sounds": "ready",
+    "game_registration": "configured"
+  },
+  "model": {
+    "scale": 1,
+    "foot_origin": true,
+    "up_axis": "Y",
+    "forward_axis": "+Z",
+    "rig_archetype": "plant",
+    "path": "/assets/monsters/m140-needle-bloom/model/game/needle-bloom.glb?motion=87ee69a6eb65"
+  },
+  "animations": {
+    "idle": {
+      "clip": "Idle",
+      "loop": true
+    },
+    "walk": {
+      "clip": "Move",
+      "loop": true
+    },
+    "attack": {
+      "clip": "Attack",
+      "loop": false,
+      "attack_sound_time": 0.06,
+      "hit_time": 0.21,
+      "contact_phase": 0.5,
+      "windup_time": 0.06,
+      "recovery_end": 0.42
+    },
+    "hit": {
+      "clip": "Hit",
+      "loop": false
+    },
+    "death": {
+      "clip": "Death",
+      "loop": false
+    },
+    "hit_ability": {
+      "clip": "Thorns",
+      "loop": false
+    }
+  },
+  "sounds": {
+    "attack_voice": [
+      "audio/attack.wav"
+    ],
+    "death": [
+      "audio/death.wav"
+    ],
+    "hit": [
+      "audio/hit.wav"
+    ],
+    "ability": []
+  }
+}

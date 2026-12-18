@@ -1,0 +1,65 @@
+{
+  "monster_id": "m150-twilight-wyrm",
+  "game_monster_id": 150,
+  "status": {
+    "model": "ready",
+    "rigging": "ready",
+    "animations": "ready",
+    "sounds": "ready",
+    "game_registration": "configured"
+  },
+  "model": {
+    "scale": 1,
+    "foot_origin": true,
+    "up_axis": "Y",
+    "forward_axis": "+Z",
+    "rig_archetype": "dragon",
+    "path": "/assets/monsters/m150-twilight-wyrm/model/game/twilight-wyrm.glb?motion=b97582d9cd85"
+  },
+  "animations": {
+    "idle": {
+      "clip": "Idle",
+      "loop": true
+    },
+    "walk": {
+      "clip": "Move",
+      "loop": true
+    },
+    "attack": {
+      "clip": "Attack",
+      "loop": false,
+      "attack_sound_time": 0.06,
+      "hit_time": 0.21,
+      "contact_phase": 0.5,
+      "windup_time": 0.06,
+      "recovery_end": 0.42
+    },
+    "hit": {
+      "clip": "Hit",
+      "loop": false
+    },
+    "death": {
+      "clip": "Death",
+      "loop": false
+    },
+    "attack_ability": {
+      "clip": "Rend",
+      "loop": false,
+      "attack_sound_time": 0.06,
+      "hit_time": 0.21,
+      "contact_phase": 0.5
+    }
+  },
+  "sounds": {
+    "attack_voice": [
+      "audio/attack.wav"
+    ],
+    "death": [
+      "audio/death.wav"
+    ],
+    "hit": [
+      "audio/hit.wav"
+    ],
+    "ability": []
+  }
+}
