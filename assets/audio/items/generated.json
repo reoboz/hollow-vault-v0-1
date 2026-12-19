@@ -2,8 +2,8 @@
   "version": 1,
   "model": "stable-audio-3-small-sfx",
   "status": "ready",
-  "expected_count": 31,
-  "ready_count": 31,
+  "expected_count": 32,
+  "ready_count": 32,
   "sounds": {
     "antidote": {
       "use": "antidote/use.wav"
@@ -34,6 +34,9 @@
     },
     "freeze-spell": {
       "use": "freeze-spell/use.wav"
+    },
+    "frost-wall": {
+      "use": "frost-wall/use.wav"
     },
     "great-potion": {
       "use": "great-potion/use.wav"
@@ -182,6 +185,15 @@
       }
     },
     "freeze-spell": {
+      "use": {
+        "duration_seconds": 1.4535,
+        "sample_rate": 44100,
+        "channels": 2,
+        "peak": 0.9,
+        "sha256": "cc827da2c418c87dacd790984d1dc22a716ccca56583ddb44ff48ed03e22cdf1"
+      }
+    },
+    "frost-wall": {
       "use": {
         "duration_seconds": 1.4535,
         "sample_rate": 44100,
