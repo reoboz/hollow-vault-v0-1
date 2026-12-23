@@ -1,0 +1,1 @@
+const a="dungeon-stone",e={UNCOMMON:1,RARE:2,EPIC:3,LEGENDARY:4},t={eliteChance:.03,rarityWeights:{UNCOMMON:50,RARE:30,EPIC:15,LEGENDARY:5}},E={id:a,name:"ダンジョンの地図",category:"material",description:"使用するとダンジョンに入場できる。",manaCost:0,icon:"stone",inventoryCategory:"keyItem",materialTier:"special",maxStack:1,capacityCost:0,discardable:!1};export{a as D,e as a,E as b,t as c};
