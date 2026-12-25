@@ -16,7 +16,7 @@
     "foot_origin": true,
     "up_axis": "Y",
     "forward_axis": "+Z",
-    "animation_path": "/assets/monsters/m088-mineral-construct/model/game/m088-mineral-construct-hv-motion-v3.glb?motion=8d6e43a451f2",
+    "animation_path": "/assets/monsters/m088-mineral-construct/model/game/m088-mineral-construct-strike-v1.glb?motion=8fe9f6d7574f",
     "sizing_clip": "Quality_Idle"
   },
   "animations": {
@@ -29,13 +29,14 @@
       "loop": true
     },
     "attack": {
-      "clip": "Quality_Attack",
+      "clip": "HV_88_Strike",
       "loop": false,
       "attack_sound_time": 0.08,
       "hit_time": 0.21,
       "windup_time": 0.08,
       "recovery_end": 0.36,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5
     },
     "hit": {
       "clip": "Quality_Hit",
@@ -89,6 +90,6 @@
     "clips": [
       "HV_88_React_MagicResist"
     ],
-    "tile_model_units": 1.0
+    "tile_model_units": 1
   }
 }

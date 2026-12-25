@@ -35,7 +35,8 @@
       "hit_time": 0.21,
       "windup_time": 0.08,
       "recovery_end": 0.36,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5833
     },
     "hit": {
       "clip": "Quality_Hit",
@@ -125,6 +126,6 @@
       "HV_67_Special_Charge_Hold",
       "HV_67_Special_Charge_Execute"
     ],
-    "tile_model_units": 1.0
+    "tile_model_units": 1
   }
 }

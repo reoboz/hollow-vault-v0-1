@@ -15,7 +15,8 @@
     "scale": 0.7,
     "foot_origin": true,
     "up_axis": "Y",
-    "forward_axis": "+Z"
+    "forward_axis": "+Z",
+    "animation_path": "/assets/monsters/m005-bat/model/game/m005-bat-strike-v1.glb?motion=69fcb37bfb98"
   },
   "animations": {
     "idle": {
@@ -33,14 +34,15 @@
       "hit_time": 0.21,
       "windup_time": 0.08,
       "recovery_end": 0.36,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5833
     },
     "hit": {
       "clip": "Quality_Hit",
       "loop": false
     },
     "death": {
-      "clip": "Quality_Death",
+      "clip": "HV_5_Fall",
       "loop": false,
       "presentation_duration_ms": 1000
     }

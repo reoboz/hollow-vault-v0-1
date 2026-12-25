@@ -16,7 +16,7 @@
     "foot_origin": true,
     "up_axis": "Y",
     "forward_axis": "+Z",
-    "animation_path": "/assets/monsters/m087-ghost/model/game/m087-ghost-hv-motion-v3.glb?motion=4e11bbbae6e2",
+    "animation_path": "/assets/monsters/m087-ghost/model/game/m087-ghost-strike-v1.glb?motion=0cee19a8da13",
     "sizing_clip": "Quality_Idle"
   },
   "animations": {
@@ -29,13 +29,14 @@
       "loop": true
     },
     "attack": {
-      "clip": "Quality_Attack",
+      "clip": "HV_87_Strike",
       "loop": false,
       "attack_sound_time": 0.08,
       "hit_time": 0.21,
       "windup_time": 0.08,
       "recovery_end": 0.36,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5
     },
     "hit": {
       "clip": "Quality_Hit",
@@ -96,6 +97,6 @@
     "clips": [
       "HV_87_Special_Silence"
     ],
-    "tile_model_units": 1.0
+    "tile_model_units": 1
   }
 }

@@ -15,7 +15,8 @@
     "scale": 1,
     "foot_origin": true,
     "up_axis": "Y",
-    "forward_axis": "+Z"
+    "forward_axis": "+Z",
+    "animation_path": "/assets/monsters/m045-armored-humanoid/model/game/m045-armored-humanoid-strike-v1.glb?motion=9eb30c980662"
   },
   "animations": {
     "idle": {
@@ -27,13 +28,14 @@
       "loop": true
     },
     "attack": {
-      "clip": "Quality_Attack",
+      "clip": "HV_45_Strike",
       "loop": false,
       "attack_sound_time": 0.08,
       "hit_time": 0.21,
       "windup_time": 0.08,
       "recovery_end": 0.36,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5
     },
     "hit": {
       "clip": "Quality_Hit",

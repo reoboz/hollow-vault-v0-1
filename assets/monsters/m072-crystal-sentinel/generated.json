@@ -16,7 +16,7 @@
     "foot_origin": true,
     "up_axis": "Y",
     "forward_axis": "+Z",
-    "animation_path": "/assets/monsters/m072-crystal-sentinel/model/game/m072-crystal-sentinel-hv-motion-v3.glb?motion=2a6161af529f",
+    "animation_path": "/assets/monsters/m072-crystal-sentinel/model/game/m072-crystal-sentinel-strike-v1.glb?motion=59fb5d438aa8",
     "sizing_clip": "Quality_Idle"
   },
   "animations": {
@@ -31,14 +31,14 @@
       "ground_locked": true
     },
     "attack": {
-      "clip": "HV_72_Attack",
+      "clip": "HV_72_Strike",
       "loop": false,
       "attack_sound_time": 0.08,
       "hit_time": 0.21,
       "windup_time": 0.08,
       "recovery_end": 0.36,
       "playback_speed": 1,
-      "contact_phase": 0.5833
+      "contact_phase": 0.5
     },
     "hit": {
       "clip": "HV_72_Hit",

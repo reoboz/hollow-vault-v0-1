@@ -15,7 +15,8 @@
     "scale": 1,
     "foot_origin": true,
     "up_axis": "Y",
-    "forward_axis": "+Z"
+    "forward_axis": "+Z",
+    "animation_path": "/assets/monsters/m082-construct/model/game/m082-construct-strike-v1.glb?motion=f0af8d038b65"
   },
   "animations": {
     "idle": {
@@ -27,13 +28,14 @@
       "loop": true
     },
     "attack": {
-      "clip": "Quality_Attack",
+      "clip": "HV_82_Strike",
       "loop": false,
       "attack_sound_time": 0.08,
       "hit_time": 0.21,
       "windup_time": 0.08,
       "recovery_end": 0.36,
-      "playback_speed": 1
+      "playback_speed": 1,
+      "contact_phase": 0.5
     },
     "hit": {
       "clip": "Quality_Hit",
