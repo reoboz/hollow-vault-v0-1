@@ -50,6 +50,7 @@
     },
     "attack_far": {
       "clip": "Attack",
+      "lunge": false,
       "loop": false,
       "source_start": 0.375,
       "source_end": 0.75,
