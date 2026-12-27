@@ -47,6 +47,18 @@
       "loop": false,
       "presentation_duration_ms": 1200,
       "playback_speed": 1.25
+    },
+    "special": {
+      "chant": {
+        "clip": "Special",
+        "loop": false,
+        "trigger": {
+          "charge": "start"
+        },
+        "mode": "standalone",
+        "presentation_duration_ms": 900,
+        "lunge": false
+      }
     }
   },
   "sounds": {

@@ -47,6 +47,20 @@
       "loop": false,
       "presentation_duration_ms": 1200,
       "playback_speed": 1.25
+    },
+    "special": {
+      "buff": {
+        "clip": "Special",
+        "loop": false,
+        "trigger": {
+          "log": [
+            "黒蝋の祈祷人形が祭壇に辿り着き"
+          ]
+        },
+        "mode": "standalone",
+        "presentation_duration_ms": 800,
+        "lunge": false
+      }
     }
   },
   "sounds": {

@@ -47,6 +47,19 @@
       "loop": false,
       "presentation_duration_ms": 1200,
       "playback_speed": 1.667
+    },
+    "special": {
+      "guard": {
+        "clip": "Special",
+        "loop": false,
+        "trigger": {
+          "log": [
+            "血印が"
+          ]
+        },
+        "mode": "hit",
+        "presentation_duration_ms": 500
+      }
     }
   },
   "sounds": {

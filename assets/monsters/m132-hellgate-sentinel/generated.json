@@ -47,6 +47,10 @@
       "loop": false,
       "presentation_duration_ms": 1200,
       "playback_speed": 1.667
+    },
+    "hit_ability": {
+      "clip": "Special",
+      "loop": false
     }
   },
   "sounds": {

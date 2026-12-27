@@ -47,6 +47,20 @@
       "loop": false,
       "presentation_duration_ms": 1200,
       "playback_speed": 1.667
+    },
+    "special": {
+      "buff": {
+        "clip": "Special",
+        "loop": false,
+        "trigger": {
+          "log": [
+            "金庫の執行官が指示を出した"
+          ]
+        },
+        "mode": "standalone",
+        "presentation_duration_ms": 800,
+        "lunge": false
+      }
     }
   },
   "sounds": {

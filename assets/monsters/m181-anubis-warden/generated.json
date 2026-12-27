@@ -47,6 +47,17 @@
       "loop": false,
       "presentation_duration_ms": 1200,
       "playback_speed": 1.611
+    },
+    "attack_ability": {
+      "clip": "Special",
+      "loop": false,
+      "attack_sound_time": 0.078,
+      "hit_time": 0.21,
+      "windup_time": 0.078,
+      "recovery_end": 0.375,
+      "playback_speed": 1,
+      "contact_phase": 0.25,
+      "presentation_duration_ms": 800
     }
   },
   "sounds": {

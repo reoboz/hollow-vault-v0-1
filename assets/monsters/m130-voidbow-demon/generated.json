@@ -60,7 +60,8 @@
       "windup_time": 0,
       "recovery_end": 1.042,
       "playback_speed": 1,
-      "presentation_duration_ms": 1042
+      "presentation_duration_ms": 1042,
+      "lunge": false
     },
     "spawn": {
       "clip": "HV_130_Spawn",

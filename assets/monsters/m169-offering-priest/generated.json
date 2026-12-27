@@ -47,6 +47,28 @@
       "loop": false,
       "presentation_duration_ms": 1200,
       "playback_speed": 1.25
+    },
+    "special": {
+      "buff": {
+        "clip": "Special",
+        "loop": false,
+        "trigger": {
+          "effect": "生贄予告"
+        },
+        "mode": "standalone",
+        "presentation_duration_ms": 800,
+        "lunge": false
+      },
+      "curse": {
+        "clip": "Special",
+        "loop": false,
+        "trigger": {
+          "effect": "生贄"
+        },
+        "mode": "standalone",
+        "presentation_duration_ms": 800,
+        "lunge": false
+      }
     }
   },
   "sounds": {

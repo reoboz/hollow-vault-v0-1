@@ -47,6 +47,20 @@
       "loop": false,
       "presentation_duration_ms": 1200,
       "playback_speed": 1.25
+    },
+    "special": {
+      "buff": {
+        "clip": "Special",
+        "loop": false,
+        "trigger": {
+          "log": [
+            "沈黙の書庫長に強化された"
+          ]
+        },
+        "mode": "standalone",
+        "presentation_duration_ms": 800,
+        "lunge": false
+      }
     }
   },
   "sounds": {

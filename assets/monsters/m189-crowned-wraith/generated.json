@@ -67,7 +67,8 @@
       "windup_time": 0.0,
       "recovery_end": 0.375,
       "playback_speed": 1,
-      "contact_phase": 0.5833
+      "contact_phase": 0.5833,
+      "lunge": false
     },
     "special": {
       "react_reflect_magic": {

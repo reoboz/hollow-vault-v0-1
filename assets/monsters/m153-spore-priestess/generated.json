@@ -47,6 +47,18 @@
       "loop": false,
       "presentation_duration_ms": 1200,
       "playback_speed": 1.611
+    },
+    "special": {
+      "buff": {
+        "clip": "Special",
+        "loop": false,
+        "trigger": {
+          "effect": "毒胞子"
+        },
+        "mode": "standalone",
+        "presentation_duration_ms": 800,
+        "lunge": false
+      }
     }
   },
   "sounds": {

@@ -47,6 +47,34 @@
       "loop": false,
       "presentation_duration_ms": 1200,
       "playback_speed": 1.611
+    },
+    "special": {
+      "chant": {
+        "clip": "Special",
+        "loop": false,
+        "trigger": {
+          "effect": "詠唱"
+        },
+        "mode": "standalone",
+        "presentation_duration_ms": 900,
+        "lunge": false
+      },
+      "blast": {
+        "clip": "Special",
+        "loop": false,
+        "trigger": {
+          "effect": "威圧"
+        },
+        "mode": "attack",
+        "presentation_duration_ms": 700,
+        "attack_sound_time": 0.078,
+        "hit_time": 0.21,
+        "windup_time": 0.078,
+        "recovery_end": 0.375,
+        "playback_speed": 1,
+        "contact_phase": 0.25,
+        "create": true
+      }
     }
   },
   "sounds": {
