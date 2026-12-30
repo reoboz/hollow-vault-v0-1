@@ -121,6 +121,18 @@
         "hit_time": 1.4,
         "contact_phase": 0.6667,
         "lunge": false
+      },
+      "roar": {
+        "clip": "HV_Boss_Roar",
+        "loop": false,
+        "trigger": {
+          "effect": "咆哮"
+        },
+        "mode": "standalone",
+        "presentation_duration_ms": 1700,
+        "hit_time": 0.5,
+        "contact_phase": 0.2941,
+        "lunge": false
       }
     }
   },
