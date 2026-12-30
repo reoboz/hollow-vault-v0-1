@@ -44,6 +44,31 @@
       "clip": "Quality_Death",
       "loop": false,
       "presentation_duration_ms": 1000
+    },
+    "special": {
+      "slam_hold": {
+        "clip": "HV_Boss_Coil",
+        "loop": false,
+        "trigger": {
+          "hold": "charge"
+        }
+      },
+      "slam": {
+        "clip": "HV_Boss_Slam",
+        "loop": false,
+        "trigger": {
+          "effect": "地響き"
+        },
+        "mode": "attack",
+        "create": true,
+        "presentation_duration_ms": 800,
+        "attack_sound_time": 0.078,
+        "hit_time": 0.21,
+        "windup_time": 0.078,
+        "recovery_end": 0.375,
+        "playback_speed": 1,
+        "contact_phase": 0.353
+      }
     }
   },
   "sounds": {

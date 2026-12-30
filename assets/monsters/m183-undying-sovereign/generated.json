@@ -50,7 +50,7 @@
     },
     "special": {
       "chant": {
-        "clip": "Special",
+        "clip": "HV_Boss_Chant",
         "loop": false,
         "trigger": {
           "effect": "詠唱"
@@ -60,7 +60,7 @@
         "lunge": false
       },
       "blast": {
-        "clip": "Special",
+        "clip": "HV_Boss_Blast",
         "loop": false,
         "trigger": {
           "effect": "威圧"
@@ -72,8 +72,22 @@
         "windup_time": 0.078,
         "recovery_end": 0.375,
         "playback_speed": 1,
-        "contact_phase": 0.25,
+        "contact_phase": 0.371,
         "create": true
+      },
+      "chant_hold": {
+        "clip": "HV_Boss_Chant_Hold",
+        "loop": false,
+        "trigger": {
+          "hold": "cast"
+        }
+      },
+      "stun_hold": {
+        "clip": "HV_Boss_Kneel",
+        "loop": false,
+        "trigger": {
+          "hold": "stun"
+        }
       }
     }
   },
