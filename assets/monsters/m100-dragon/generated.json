@@ -57,7 +57,7 @@
         "clip": "HV_Boss_Slam",
         "loop": false,
         "trigger": {
-          "effect": "地響き"
+          "effect": "\u5730\u97ff\u304d"
         },
         "mode": "attack",
         "create": true,
@@ -68,6 +68,82 @@
         "recovery_end": 0.375,
         "playback_speed": 1,
         "contact_phase": 0.353
+      },
+      "roar": {
+        "clip": "HV_Boss_Roar",
+        "loop": false,
+        "trigger": {
+          "effect": "\u5486\u54ee"
+        },
+        "mode": "standalone",
+        "presentation_duration_ms": 1800,
+        "hit_time": 0.5,
+        "contact_phase": 0.2778,
+        "lunge": false
+      },
+      "resonance": {
+        "clip": "HV_Boss_Roar",
+        "loop": false,
+        "trigger": {
+          "effect": "\u6c34\u6676\u5171\u9cf4"
+        },
+        "mode": "standalone",
+        "presentation_duration_ms": 1800,
+        "hit_time": 0.5,
+        "contact_phase": 0.2778,
+        "lunge": false
+      },
+      "crystals": {
+        "clip": "HV_Boss_Quake",
+        "loop": false,
+        "trigger": {
+          "effect": "\u6676\u77f3\u843d\u3068\u3057"
+        },
+        "mode": "standalone",
+        "presentation_duration_ms": 1500,
+        "hit_time": 0.55,
+        "contact_phase": 0.3667,
+        "lunge": false
+      },
+      "spin": {
+        "clip": "HV_Boss_Spin",
+        "loop": false,
+        "trigger": {
+          "effect": "\u5c3e\u306e\u4e00\u56de\u8ee2"
+        },
+        "mode": "attack",
+        "presentation_duration_ms": 1000,
+        "hit_time": 0.4,
+        "contact_phase": 0.4,
+        "lunge": false,
+        "create": true,
+        "full_length": true
+      },
+      "burrow": {
+        "clip": "HV_Boss_Burrow",
+        "loop": false,
+        "trigger": {
+          "effect": "\u5730\u4e2d\u6f5c\u884c"
+        },
+        "mode": "standalone",
+        "presentation_duration_ms": 1200,
+        "hit_time": 0.44,
+        "contact_phase": 0.3667,
+        "lunge": false
+      },
+      "emerge": {
+        "clip": "HV_Boss_Emerge",
+        "loop": false,
+        "trigger": {
+          "effect": "\u5730\u4e2d\u7a81\u4e0a"
+        },
+        "mode": "attack",
+        "presentation_duration_ms": 1100,
+        "hit_time": 0.3,
+        "contact_phase": 0.2727,
+        "lunge": false,
+        "create": true,
+        "full_length": true
       }
     }
   },

@@ -57,7 +57,7 @@
         "clip": "HV_Boss_Slam",
         "loop": false,
         "trigger": {
-          "effect": "地響き"
+          "effect": "\u5730\u97ff\u304d"
         },
         "mode": "attack",
         "create": true,
@@ -68,6 +68,134 @@
         "recovery_end": 0.375,
         "playback_speed": 1,
         "contact_phase": 0.375
+      },
+      "roar": {
+        "clip": "HV_Boss_Roar",
+        "loop": false,
+        "trigger": {
+          "effect": "\u5486\u54ee"
+        },
+        "mode": "standalone",
+        "presentation_duration_ms": 1700,
+        "hit_time": 0.5,
+        "contact_phase": 0.2941,
+        "lunge": false
+      },
+      "feathers": {
+        "clip": "HV_Boss_Feathers",
+        "loop": false,
+        "trigger": {
+          "effect": "\u7fbd\u6839\u306e\u96e8"
+        },
+        "mode": "standalone",
+        "presentation_duration_ms": 1300,
+        "hit_time": 0.42,
+        "contact_phase": 0.3231,
+        "lunge": false
+      },
+      "brace_hold": {
+        "clip": "HV_Boss_Brace",
+        "loop": false,
+        "trigger": {
+          "hold": "brace"
+        }
+      },
+      "gust": {
+        "clip": "HV_Boss_Gust",
+        "loop": false,
+        "trigger": {
+          "effect": "\u7ffc\u306e\u7a81\u98a8"
+        },
+        "mode": "attack",
+        "presentation_duration_ms": 1000,
+        "hit_time": 0.28,
+        "contact_phase": 0.28,
+        "lunge": false,
+        "create": true,
+        "full_length": true
+      },
+      "takeoff": {
+        "clip": "HV_Boss_Takeoff",
+        "loop": false,
+        "trigger": {
+          "effect": "\u98db\u7fd4"
+        },
+        "mode": "standalone",
+        "presentation_duration_ms": 1050,
+        "hit_time": 0.38,
+        "contact_phase": 0.3619,
+        "lunge": false
+      },
+      "dive": {
+        "clip": "HV_Boss_Dive",
+        "loop": false,
+        "trigger": {
+          "effect": "\u6025\u964d\u4e0b"
+        },
+        "mode": "attack",
+        "presentation_duration_ms": 1000,
+        "hit_time": 0.36,
+        "contact_phase": 0.36,
+        "lunge": false,
+        "create": true,
+        "full_length": true
+      },
+      "rest_hold": {
+        "clip": "HV_Boss_Stagger",
+        "loop": false,
+        "trigger": {
+          "hold": "rest"
+        }
+      },
+      "storm": {
+        "clip": "HV_Boss_Storm",
+        "loop": false,
+        "trigger": {
+          "effect": "\u6bd2\u6cbc\u306e\u5d50"
+        },
+        "mode": "standalone",
+        "presentation_duration_ms": 1600,
+        "hit_time": 0.6,
+        "contact_phase": 0.375,
+        "lunge": false
+      },
+      "cast_hold": {
+        "clip": "HV_Boss_Call_Hold",
+        "loop": false,
+        "trigger": {
+          "hold": "cast"
+        }
+      },
+      "call": {
+        "clip": "HV_Boss_Call",
+        "loop": false,
+        "trigger": {
+          "effect": "\u7737\u5c5e\u53ec\u96c6"
+        },
+        "mode": "standalone",
+        "presentation_duration_ms": 1300,
+        "hit_time": 0.5,
+        "contact_phase": 0.3846,
+        "lunge": false
+      },
+      "preen": {
+        "clip": "HV_Boss_Preen",
+        "loop": false,
+        "trigger": {
+          "effect": "\u7fbd\u7e55\u3044"
+        },
+        "mode": "standalone",
+        "presentation_duration_ms": 1000,
+        "hit_time": 0.45,
+        "contact_phase": 0.45,
+        "lunge": false
+      },
+      "preen_hold": {
+        "clip": "HV_Boss_Preen_Hold",
+        "loop": false,
+        "trigger": {
+          "hold": "preen"
+        }
       }
     }
   },
