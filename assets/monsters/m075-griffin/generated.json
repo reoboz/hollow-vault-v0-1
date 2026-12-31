@@ -69,6 +69,13 @@
         "playback_speed": 1,
         "contact_phase": 0.375
       },
+      "roar_hold": {
+        "clip": "HV_Boss_Roar_Hold",
+        "loop": true,
+        "trigger": {
+          "hold": "roar"
+        }
+      },
       "roar": {
         "clip": "HV_Boss_Roar",
         "loop": false,

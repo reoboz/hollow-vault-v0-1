@@ -122,6 +122,13 @@
         "contact_phase": 0.6667,
         "lunge": false
       },
+      "roar_hold": {
+        "clip": "HV_Boss_Roar_Hold",
+        "loop": true,
+        "trigger": {
+          "hold": "roar"
+        }
+      },
       "roar": {
         "clip": "HV_Boss_Roar",
         "loop": false,
