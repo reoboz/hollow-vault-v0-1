@@ -54,9 +54,7 @@
         "loop": false,
         "clip": "HV_13_Special_Buff",
         "trigger": {
-          "log": [
-            "が攻撃+6（5ターン）"
-          ]
+          "cue": "rally"
         },
         "mode": "standalone",
         "presentation_duration_ms": 450,
